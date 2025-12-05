@@ -1,0 +1,196 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Modern UI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4e54c8, #8f94fb);
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        /* NAVBAR (same as home) */
+        nav {
+            width: 100%;
+            padding: 18px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        nav .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffd369;
+        }
+
+        .auth-buttons a {
+            padding: 10px 18px;
+            margin-left: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .login-btn {
+            border: 2px solid #fff;
+            color: #fff;
+        }
+
+        .login-btn:hover {
+            background: #fff;
+            color: #4e54c8;
+        }
+
+        .register-btn {
+            background: #ffd369;
+            color: #333;
+        }
+
+        .register-btn:hover {
+            background: #ffca2c;
+        }
+
+        /* ABOUT SECTION */
+        .about-section {
+            padding: 150px 40px 80px;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-section h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .about-section p.subtitle {
+            font-size: 20px;
+            opacity: 0.9;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* CARDS */
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .card {
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            backdrop-filter: blur(8px);
+            transition: 0.3s;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+        }
+
+        .card h3 {
+            font-size: 24px;
+            color: #ffd369;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">MyWebsite</div>
+
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="auth-buttons">
+            <a href="#" class="login-btn">Login</a>
+            <a href="#" class="register-btn">Register</a>
+        </div>
+    </nav>
+
+    <!-- ABOUT SECTION -->
+    <div class="about-section">
+        <h1>About Us</h1>
+        <p class="subtitle">
+            Learn more about who we are, what we do, and how we deliver modern, visually appealing, and user-friendly digital experiences.
+        </p>
+
+        <div class="cards-container">
+
+            <div class="card">
+                <h3>✨ Our Vision</h3>
+                <p>
+                    To inspire creativity and build beautiful digital products that enhance user experiences through simplicity and elegance.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💡 What We Do</h3>
+                <p>
+                    We design modern UI/UX layouts, create responsive websites, and build clean graphical interfaces for all screen sizes.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Our Mission</h3>
+                <p>
+                    To provide engaging, smooth, and high-quality digital designs that help brands stand out in a visually powerful way.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
